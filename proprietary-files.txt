@@ -1,0 +1,4 @@
+# All pinned blobs below are extracted from tundra_g U1SJ34.2-92-10
+
+product/app/MotoPhotoEditor/MotoPhotoEditor.apk|2f5037bb4cd6bdfd3c80f26db623a0b24b4db1cc
+product/etc/permissions/com.motorola.photoeditor.xml|b86c9ffee842f3f0a979e4ad8ad893fa2955d923

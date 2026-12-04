@@ -1,0 +1,31 @@
+//
+// SPDX-FileCopyrightText: The Android Open Source Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+soong_namespace {
+}
+
+android_app_import {
+	name: "MotoPhotoEditor",
+	owner: "motorola",
+	apk: "proprietary/product/app/MotoPhotoEditor/MotoPhotoEditor.apk",
+	preprocessed: true,
+	presigned: true,
+	dex_preopt: {
+		enabled: false,
+	},
+	required: [
+		"com.motorola.photoeditor",
+	],
+	product_specific: true,
+}
+
+prebuilt_etc {
+	name: "com.motorola.photoeditor",
+	owner: "motorola",
+	sub_dir: "permissions",
+	src: "proprietary/product/etc/permissions/com.motorola.photoeditor.xml",
+	filename_from_src: true,
+	product_specific: true,
+}
